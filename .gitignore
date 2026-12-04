@@ -1,0 +1,6 @@
+# Keep private proposal documents and local helper scripts out of public GitHub Pages
+*.docx
+*.xlsx
+run_prototype.bat
+.DS_Store
+Thumbs.db
